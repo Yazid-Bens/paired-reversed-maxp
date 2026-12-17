@@ -3,7 +3,6 @@
 **Authors:** Mohamed El Yazid Bensirat<sup>1</sup> and [Mohammed SALEM](https://orcid.org/0000-0001-7052-5978)<sup>1,2</sup>  
 **Affiliation:** <sup>1</sup>LISYS Lab, University of Mascara, Algeria  
 **Contact:** `bensamine29@gmail.com` | `salem@univ-mascara.dz`  
-**Paper:** [PDF](paper/paired_reversed_maxp_paper.pdf) *(add the compiled PDF to `paper/` if you upload it)*
 
 ---
 
