@@ -1,0 +1,77 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Large model caches, embeddings, and vector indexes
+*.faiss
+*.index
+*.npy
+*.npz
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+.cache/
+huggingface/
+models/
+
+# Raw/temporary data downloads
+data/
+downloads/
+tmp/
+
+# Superseded/scratch results (uncomment if you keep them locally)
+# results/pilot_qwen3_0.6b.csv
+# results/step3_all_models.csv
+# results/step5c_granularity_ablation.csv
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Old / intermediate CSVs (kept locally, not pushed)
+results/fix5_gte_en_fp32_aligned.csv
+results/pilot_qwen3_0.6b.csv
+results/step3_all_models.csv
+results/step3_all_models_aligned.csv
+results/step3_first3_models.csv
+results/step3_jina.csv
+results/step5c_granularity_ablation.csv
+# Third-party clone and old results (kept locally, not pushed)
+fair-sentence-transformers/
+results/step3_all_models.csv
+src/results/figures/
+src/results/fix5_gte_en_fp32_aligned.csv
+src/results/pilot_qwen3_0.6b.csv
+src/results/step3_all_models.csv
+src/results/step3_all_models_aligned.csv
+src/results/step3_first3_models.csv
+src/results/step3_jina.csv
+src/results/step5c_granularity_ablation.csv

@@ -1,0 +1,10 @@
+Model,Method,0+,100+,200+,300+,400+,500+,HM,PSI,MRR@10
+Qwen3-Embedding-0.6B,1. Unmodified Baseline,80.45,78.87,77.38,75.42,73.07,69.6,75.62,0.135,71.87
+Qwen3-Embedding-0.6B,2. Paired Reversed MaxP (Yours),79.33,78.07,78.13,77.87,76.28,75.14,77.45,0.053,73.57
+Qwen3-Embedding-0.6B,3. 2-Way Half-Split MaxP,83.0,81.03,78.8,78.89,74.76,73.29,78.15,0.117,74.74
+bge-m3,1. Unmodified Baseline,84.81,81.56,82.01,80.68,77.71,76.01,80.36,0.104,76.91
+bge-m3,2. Paired Reversed MaxP (Yours),84.15,81.17,82.05,81.94,80.23,81.22,81.78,0.047,78.42
+bge-m3,3. 2-Way Half-Split MaxP,87.53,84.32,84.41,83.57,81.38,80.93,83.63,0.075,80.51
+gte-multilingual-base,1. Unmodified Baseline,85.02,84.39,84.26,84.14,82.67,79.63,83.31,0.063,79.64
+gte-multilingual-base,2. Paired Reversed MaxP (Yours),84.02,83.55,84.3,84.81,83.52,83.47,83.94,0.016,80.4
+gte-multilingual-base,3. 2-Way Half-Split MaxP,85.46,85.01,85.25,85.14,83.61,82.66,84.51,0.033,81.0

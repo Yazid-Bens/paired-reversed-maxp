@@ -1,0 +1,15 @@
+# Install PyTorch separately for your GPU/CUDA version if needed.
+# Tested stack: Python 3.13, torch==2.15.0 (cu128)
+torch>=2.5.0
+sentence-transformers>=3.0.0
+transformers>=4.45.0
+datasets>=3.0.0
+ranx>=0.3.20
+faiss-cpu>=1.8.0
+nltk>=3.9.0
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.13.0
+tqdm>=4.66.0
+matplotlib>=3.9.0
+jupyter>=1.0.0

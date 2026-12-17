@@ -1,0 +1,1201 @@
+qid,Bucket,Method,Hit@3,EM,F1
+570ad7de4103511400d59a7d,0+,1. Unmodified Baseline,100.0,100.0,100.0
+570ad7de4103511400d59a7d,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727be76ff5b5019007d9414,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5727be76ff5b5019007d9414,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573352f9d058e614000b5860,0+,1. Unmodified Baseline,100.0,0.0,40.0
+573352f9d058e614000b5860,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+56cfb206234ae51400d9be8f,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56cfb206234ae51400d9be8f,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57314282a5e9cc1400cdbde3,0+,1. Unmodified Baseline,100.0,0.0,22.222222222222225
+57314282a5e9cc1400cdbde3,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,22.222222222222225
+56e7957600c9c71400d77302,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56e7957600c9c71400d77302,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e75e8800c9c71400d77034,0+,1. Unmodified Baseline,0.0,100.0,100.0
+56e75e8800c9c71400d77034,0+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+573089b78ab72b1400f9c560,0+,1. Unmodified Baseline,100.0,0.0,92.3076923076923
+573089b78ab72b1400f9c560,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572f0ab9cb0c0d14000f173e,0+,1. Unmodified Baseline,100.0,0.0,0.0
+572f0ab9cb0c0d14000f173e,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570c5881b3d812140066d16a,0+,1. Unmodified Baseline,100.0,0.0,47.05882352941177
+570c5881b3d812140066d16a,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,47.05882352941177
+5727ae872ca10214002d93a2,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5727ae872ca10214002d93a2,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5706587852bb8914006899eb,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5706587852bb8914006899eb,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56e8368700c9c71400d7765b,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56e8368700c9c71400d7765b,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570e2d500b85d914000d7d09,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+570e2d500b85d914000d7d09,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+572833d43acd2414000df6de,0+,1. Unmodified Baseline,100.0,0.0,33.333333333333336
+572833d43acd2414000df6de,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,42.10526315789474
+572fe109a23a5019007fcacd,0+,1. Unmodified Baseline,100.0,0.0,96.96969696969697
+572fe109a23a5019007fcacd,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,96.96969696969697
+56f8be139e9bad19000a0400,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56f8be139e9bad19000a0400,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f8b9b947a6a140053ca4e,0+,1. Unmodified Baseline,0.0,0.0,0.0
+572f8b9b947a6a140053ca4e,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572836d4ff5b5019007d9f36,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572836d4ff5b5019007d9f36,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ff935b2c2fd140056869b,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572ff935b2c2fd140056869b,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570cdf17fed7b91900d45a3f,0+,1. Unmodified Baseline,100.0,100.0,100.0
+570cdf17fed7b91900d45a3f,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e06783231d4119001ac0aa,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56e06783231d4119001ac0aa,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5730401c04bcaa1900d7740d,0+,1. Unmodified Baseline,100.0,0.0,43.47826086956522
+5730401c04bcaa1900d7740d,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,47.61904761904762
+5706282e52bb89140068990a,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5706282e52bb89140068990a,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56d64dca1c85041400947090,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56d64dca1c85041400947090,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e1b959cd28a01900c67ad0,0+,1. Unmodified Baseline,100.0,0.0,40.0
+56e1b959cd28a01900c67ad0,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+5729083a3f37b31900477fb5,0+,1. Unmodified Baseline,0.0,0.0,33.33333333333333
+5729083a3f37b31900477fb5,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,33.33333333333333
+5709b50eed30961900e8443b,0+,1. Unmodified Baseline,100.0,0.0,40.0
+5709b50eed30961900e8443b,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+56e7a09b00c9c71400d7741d,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56e7a09b00c9c71400d7741d,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e14848cd28a01900c67739,0+,1. Unmodified Baseline,100.0,0.0,80.0
+56e14848cd28a01900c67739,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5726c0d2f1498d1400e8ea3b,0+,1. Unmodified Baseline,100.0,0.0,80.0
+5726c0d2f1498d1400e8ea3b,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+572eee7903f9891900756aeb,0+,1. Unmodified Baseline,100.0,0.0,0.0
+572eee7903f9891900756aeb,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57278bfcf1498d1400e8fb8f,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57278bfcf1498d1400e8fb8f,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572eca2903f9891900756a2b,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572eca2903f9891900756a2b,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5733e44a4776f4190066143e,0+,1. Unmodified Baseline,0.0,0.0,0.0
+5733e44a4776f4190066143e,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572f8918947a6a140053ca3b,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572f8918947a6a140053ca3b,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e0d09f7aa994140058e73f,0+,1. Unmodified Baseline,100.0,0.0,44.44444444444444
+56e0d09f7aa994140058e73f,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,44.44444444444444
+5733e573d058e614000b6515,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5733e573d058e614000b6515,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56f7467aaef2371900625a93,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56f7467aaef2371900625a93,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5711165aa58dae1900cd6bfa,0+,1. Unmodified Baseline,100.0,0.0,85.71428571428571
+5711165aa58dae1900cd6bfa,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,85.71428571428571
+56bfacdda10cfb140055122c,0+,1. Unmodified Baseline,0.0,0.0,0.0
+56bfacdda10cfb140055122c,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f82596aef2371900625e2d,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56f82596aef2371900625e2d,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57278f7edd62a815002ea060,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57278f7edd62a815002ea060,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572b5ad134ae481900deadb7,0+,1. Unmodified Baseline,0.0,0.0,13.333333333333334
+572b5ad134ae481900deadb7,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,13.333333333333334
+56f8cfb29e9bad19000a056c,0+,1. Unmodified Baseline,100.0,0.0,0.0
+56f8cfb29e9bad19000a056c,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5733ff844776f41900661687,0+,1. Unmodified Baseline,100.0,0.0,50.0
+5733ff844776f41900661687,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+572fbcc4947a6a140053cc0a,0+,1. Unmodified Baseline,100.0,0.0,40.0
+572fbcc4947a6a140053cc0a,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+56e81e5837bdd419002c4428,0+,1. Unmodified Baseline,100.0,0.0,14.285714285714285
+56e81e5837bdd419002c4428,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,14.285714285714285
+572aa0a1be1ee31400cb80d5,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572aa0a1be1ee31400cb80d5,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56ea98980030b61400a34fc7,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56ea98980030b61400a34fc7,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726ba3f708984140094cf62,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5726ba3f708984140094cf62,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57296f966aef051400154ea3,0+,1. Unmodified Baseline,100.0,0.0,50.0
+57296f966aef051400154ea3,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+57328a3b57eb1f1400fd2d91,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57328a3b57eb1f1400fd2d91,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57293d721d046914007791c3,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57293d721d046914007791c3,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570b48596b8089140040f856,0+,1. Unmodified Baseline,100.0,100.0,100.0
+570b48596b8089140040f856,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5728e2104b864d1900165012,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5728e2104b864d1900165012,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e43be78c00841900fbaf4f,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56e43be78c00841900fbaf4f,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d632371c85041400946fe0,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56d632371c85041400946fe0,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56debfd9c65bf219000b3d31,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56debfd9c65bf219000b3d31,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572714d2708984140094d975,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572714d2708984140094d975,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57335048d058e614000b5836,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57335048d058e614000b5836,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f984649b226e1400dd14f4,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56f984649b226e1400dd14f4,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d3805859d6e41400146581,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56d3805859d6e41400146581,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5732813857eb1f1400fd2d4a,0+,1. Unmodified Baseline,0.0,0.0,0.0
+5732813857eb1f1400fd2d4a,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57303157b2c2fd1400568a37,0+,1. Unmodified Baseline,100.0,0.0,0.0
+57303157b2c2fd1400568a37,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f9d96b9e9bad19000a0b0f,0+,1. Unmodified Baseline,0.0,0.0,0.0
+56f9d96b9e9bad19000a0b0f,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56cff00f234ae51400d9c113,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56cff00f234ae51400d9c113,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cec2a1aab44d1400b889e1,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56cec2a1aab44d1400b889e1,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57327d1a0fdd8d15006c6b15,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57327d1a0fdd8d15006c6b15,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731d900b9d445190005e5af,0+,1. Unmodified Baseline,100.0,0.0,36.36363636363636
+5731d900b9d445190005e5af,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,36.36363636363636
+5733f6204776f419006615c9,0+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5733f6204776f419006615c9,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56e1399dcd28a01900c676cf,0+,1. Unmodified Baseline,0.0,0.0,50.0
+56e1399dcd28a01900c676cf,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,50.0
+5706219a52bb8914006898d8,0+,1. Unmodified Baseline,0.0,100.0,100.0
+5706219a52bb8914006898d8,0+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57318c85a5e9cc1400cdc03b,0+,1. Unmodified Baseline,0.0,0.0,0.0
+57318c85a5e9cc1400cdc03b,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5730d22faca1c71400fe5aed,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5730d22faca1c71400fe5aed,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726f52c5951b619008f835f,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5726f52c5951b619008f835f,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726f818f1498d1400e8f153,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5726f818f1498d1400e8f153,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572817474b864d1900164458,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572817474b864d1900164458,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dfc2b77aa994140058e153,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfc2b77aa994140058e153,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727d6e7ff5b5019007d9690,0+,1. Unmodified Baseline,100.0,0.0,50.0
+5727d6e7ff5b5019007d9690,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+56dfb3687aa994140058dfef,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfb3687aa994140058dfef,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570b92846b8089140040f99a,0+,1. Unmodified Baseline,100.0,100.0,100.0
+570b92846b8089140040f99a,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57264caef1498d1400e8db70,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57264caef1498d1400e8db70,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ffe9ea23a5019007fcc1f,0+,1. Unmodified Baseline,0.0,0.0,0.0
+572ffe9ea23a5019007fcc1f,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57340e5dd058e614000b68b9,0+,1. Unmodified Baseline,100.0,0.0,40.0
+57340e5dd058e614000b68b9,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+57265236708984140094c249,0+,1. Unmodified Baseline,100.0,100.0,100.0
+57265236708984140094c249,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5719e19110f8ca1400304e83,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5719e19110f8ca1400304e83,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a6092fed8de19000d5bc5,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572a6092fed8de19000d5bc5,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cec88baab44d1400b88a45,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56cec88baab44d1400b88a45,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573122cea5e9cc1400cdbc7f,0+,1. Unmodified Baseline,100.0,0.0,80.0
+573122cea5e9cc1400cdbc7f,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+570dec460dc6ce1900204d0c,0+,1. Unmodified Baseline,100.0,100.0,100.0
+570dec460dc6ce1900204d0c,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cfab96234ae51400d9be45,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56cfab96234ae51400d9be45,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5724d6a60ba9f01400d97b91,0+,1. Unmodified Baseline,100.0,100.0,100.0
+5724d6a60ba9f01400d97b91,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57300d78b2c2fd14005687b2,0+,1. Unmodified Baseline,100.0,0.0,57.14285714285715
+57300d78b2c2fd14005687b2,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,57.14285714285715
+5726e74b708984140094d55a,0+,1. Unmodified Baseline,0.0,0.0,0.0
+5726e74b708984140094d55a,0+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572804594b864d190016423a,0+,1. Unmodified Baseline,100.0,100.0,100.0
+572804594b864d190016423a,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573367034776f41900660a0b,0+,1. Unmodified Baseline,100.0,0.0,0.0
+573367034776f41900660a0b,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56f97afc9e9bad19000a09a2,0+,1. Unmodified Baseline,0.0,100.0,100.0
+56f97afc9e9bad19000a09a2,0+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+56d5aeea1c85041400946db3,0+,1. Unmodified Baseline,100.0,100.0,100.0
+56d5aeea1c85041400946db3,0+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5705eb3152bb89140068969d,0+,1. Unmodified Baseline,100.0,0.0,40.0
+5705eb3152bb89140068969d,0+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+572759665951b619008f8884,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572759665951b619008f8884,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571a39aa4faf5e1900b8a92f,100+,1. Unmodified Baseline,100.0,0.0,0.0
+571a39aa4faf5e1900b8a92f,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570d7708b3d812140066d9b0,100+,1. Unmodified Baseline,100.0,0.0,54.54545454545454
+570d7708b3d812140066d9b0,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,54.54545454545454
+5709614c200fba1400367f0d,100+,1. Unmodified Baseline,100.0,0.0,0.0
+5709614c200fba1400367f0d,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5727478cf1498d1400e8f59c,100+,1. Unmodified Baseline,0.0,0.0,0.0
+5727478cf1498d1400e8f59c,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5726b1c6f1498d1400e8e7ab,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5726b1c6f1498d1400e8e7ab,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cbe2fd6d243a140015edcc,100+,1. Unmodified Baseline,0.0,0.0,0.0
+56cbe2fd6d243a140015edcc,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57336755d058e614000b5a3e,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57336755d058e614000b5a3e,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726b533dd62a815002e8d8f,100+,1. Unmodified Baseline,0.0,0.0,0.0
+5726b533dd62a815002e8d8f,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5735ffae012e2f140011a115,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5735ffae012e2f140011a115,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57287ddf3acd2414000dfa40,100+,1. Unmodified Baseline,0.0,0.0,0.0
+57287ddf3acd2414000dfa40,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572ee71203f9891900756adc,100+,1. Unmodified Baseline,0.0,0.0,0.0
+572ee71203f9891900756adc,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5730258e04bcaa1900d77226,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5730258e04bcaa1900d77226,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57302d33947a6a140053d21c,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57302d33947a6a140053d21c,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57107c24a58dae1900cd69ec,100+,1. Unmodified Baseline,0.0,100.0,100.0
+57107c24a58dae1900cd69ec,100+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+5727cfa22ca10214002d9716,100+,1. Unmodified Baseline,100.0,0.0,80.0
+5727cfa22ca10214002d9716,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+573409cd4776f41900661774,100+,1. Unmodified Baseline,100.0,100.0,100.0
+573409cd4776f41900661774,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731dedd0fdd8d15006c65cc,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5731dedd0fdd8d15006c65cc,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57339840d058e614000b5e4c,100+,1. Unmodified Baseline,100.0,0.0,61.53846153846153
+57339840d058e614000b5e4c,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,61.53846153846153
+56e0a0c97aa994140058e65e,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56e0a0c97aa994140058e65e,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56df53c48bc80c19004e4a9f,100+,1. Unmodified Baseline,100.0,0.0,0.0
+56df53c48bc80c19004e4a9f,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57268f475951b619008f7692,100+,1. Unmodified Baseline,100.0,0.0,0.0
+57268f475951b619008f7692,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5726d94d708984140094d37a,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5726d94d708984140094d37a,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f9f869f34c681400b0bf17,100+,1. Unmodified Baseline,100.0,0.0,0.0
+56f9f869f34c681400b0bf17,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5730ab3a8ab72b1400f9c65c,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5730ab3a8ab72b1400f9c65c,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727d6b4ff5b5019007d9687,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5727d6b4ff5b5019007d9687,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dc56a414d3a41400c267d9,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56dc56a414d3a41400c267d9,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572511840a492a19004356d3,100+,1. Unmodified Baseline,100.0,0.0,0.0
+572511840a492a19004356d3,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5727a452ff5b5019007d91c2,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5727a452ff5b5019007d91c2,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572e8261c246551400ce4286,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572e8261c246551400ce4286,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d9e727dc89441400fdb8f3,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56d9e727dc89441400fdb8f3,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f75395aef2371900625b1b,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56f75395aef2371900625b1b,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572fc711947a6a140053cc9e,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572fc711947a6a140053cc9e,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dd30949a695914005b954d,100+,1. Unmodified Baseline,100.0,0.0,0.0
+56dd30949a695914005b954d,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56d998c8dc89441400fdb597,100+,1. Unmodified Baseline,100.0,0.0,0.0
+56d998c8dc89441400fdb597,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56dfae9c7aa994140058dfde,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfae9c7aa994140058dfde,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572778e8dd62a815002e9dd4,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572778e8dd62a815002e9dd4,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57064c4575f01819005e7b1c,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57064c4575f01819005e7b1c,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dfecfb231d4119001abea9,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfecfb231d4119001abea9,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f8e01d9b226e1400dd1164,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56f8e01d9b226e1400dd1164,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570888bf9928a814004714dc,100+,1. Unmodified Baseline,100.0,0.0,0.0
+570888bf9928a814004714dc,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572bfb8c750c471900ed4c60,100+,1. Unmodified Baseline,100.0,0.0,50.0
+572bfb8c750c471900ed4c60,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+572abb9a34ae481900deac8b,100+,1. Unmodified Baseline,0.0,0.0,0.0
+572abb9a34ae481900deac8b,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57263cb938643c19005ad356,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57263cb938643c19005ad356,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570d7a98fed7b91900d461aa,100+,1. Unmodified Baseline,100.0,0.0,0.0
+570d7a98fed7b91900d461aa,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56e763f737bdd419002c3f2e,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56e763f737bdd419002c3f2e,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726224738643c19005ad06f,100+,1. Unmodified Baseline,100.0,0.0,50.0
+5726224738643c19005ad06f,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5727dd873acd2414000dee66,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5727dd873acd2414000dee66,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56f977009b226e1400dd1479,100+,1. Unmodified Baseline,100.0,0.0,42.857142857142854
+56f977009b226e1400dd1479,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,42.857142857142854
+57269b9bdd62a815002e8af4,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57269b9bdd62a815002e8af4,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57080f77efce8f15003a7d9a,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57080f77efce8f15003a7d9a,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726c1e5f1498d1400e8ea62,100+,1. Unmodified Baseline,0.0,0.0,0.0
+5726c1e5f1498d1400e8ea62,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57262cc0ec44d21400f3db9c,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57262cc0ec44d21400f3db9c,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56d3f37f2ccc5a1400d82f85,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56d3f37f2ccc5a1400d82f85,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728da2b2ca10214002da98d,100+,1. Unmodified Baseline,100.0,0.0,0.0
+5728da2b2ca10214002da98d,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56e1c9bfe3433e1400423193,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56e1c9bfe3433e1400423193,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726b4e35951b619008f7b38,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5726b4e35951b619008f7b38,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731939a497a881900249061,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5731939a497a881900249061,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571a663e4faf5e1900b8a985,100+,1. Unmodified Baseline,100.0,0.0,80.0
+571a663e4faf5e1900b8a985,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+56de5ba04396321400ee284f,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56de5ba04396321400ee284f,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cf58f7aab44d1400b890b7,100+,1. Unmodified Baseline,0.0,0.0,66.66666666666666
+56cf58f7aab44d1400b890b7,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+570b17956b8089140040f70a,100+,1. Unmodified Baseline,100.0,100.0,100.0
+570b17956b8089140040f70a,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731b629b9d445190005e494,100+,1. Unmodified Baseline,100.0,0.0,0.0
+5731b629b9d445190005e494,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56cede40aab44d1400b88b73,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56cede40aab44d1400b88b73,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dfef72231d4119001abebc,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfef72231d4119001abebc,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570a85944103511400d59800,100+,1. Unmodified Baseline,100.0,100.0,100.0
+570a85944103511400d59800,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57321849b9d445190005e7dc,100+,1. Unmodified Baseline,100.0,0.0,0.0
+57321849b9d445190005e7dc,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56ddeb0c9a695914005b96ba,100+,1. Unmodified Baseline,0.0,0.0,0.0
+56ddeb0c9a695914005b96ba,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56f89b409b226e1400dd0cb1,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56f89b409b226e1400dd0cb1,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5733c0e6d058e614000b61d8,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5733c0e6d058e614000b61d8,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56df2305c65bf219000b3f97,100+,1. Unmodified Baseline,100.0,0.0,0.0
+56df2305c65bf219000b3f97,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570ce1a4b3d812140066d2db,100+,1. Unmodified Baseline,100.0,100.0,100.0
+570ce1a4b3d812140066d2db,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572792fdf1498d1400e8fc98,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572792fdf1498d1400e8fc98,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5711288ea58dae1900cd6cda,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5711288ea58dae1900cd6cda,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56fa083af34c681400b0bf70,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56fa083af34c681400b0bf70,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dde72f66d3e219004dadbe,100+,1. Unmodified Baseline,100.0,0.0,77.77777777777779
+56dde72f66d3e219004dadbe,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,77.77777777777779
+56fb30738f12f31900630306,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56fb30738f12f31900630306,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57325b510fdd8d15006c6a19,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57325b510fdd8d15006c6a19,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572c9e01f182dd1900d7c7fe,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+572c9e01f182dd1900d7c7fe,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5726aaf25951b619008f7973,100+,1. Unmodified Baseline,100.0,0.0,28.57142857142857
+5726aaf25951b619008f7973,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,28.57142857142857
+570d2f3db3d812140066d50a,100+,1. Unmodified Baseline,100.0,100.0,100.0
+570d2f3db3d812140066d50a,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e1765fcd28a01900c67972,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56e1765fcd28a01900c67972,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572694255951b619008f7743,100+,1. Unmodified Baseline,100.0,100.0,100.0
+572694255951b619008f7743,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5705edea52bb8914006896d5,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5705edea52bb8914006896d5,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d96856dc89441400fdb40a,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56d96856dc89441400fdb40a,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d5cd181c85041400946de5,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56d5cd181c85041400946de5,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f7f37b2c2fd1400568191,100+,1. Unmodified Baseline,100.0,0.0,80.0
+572f7f37b2c2fd1400568191,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+56fae8b88f12f319006302aa,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56fae8b88f12f319006302aa,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726b9d05951b619008f7be8,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5726b9d05951b619008f7be8,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731a8d20fdd8d15006c6436,100+,1. Unmodified Baseline,100.0,0.0,88.8888888888889
+5731a8d20fdd8d15006c6436,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,88.8888888888889
+5709667eed30961900e840a1,100+,1. Unmodified Baseline,0.0,0.0,44.44444444444444
+5709667eed30961900e840a1,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,44.44444444444444
+5710968aa58dae1900cd6a89,100+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5710968aa58dae1900cd6a89,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5705ea7975f01819005e775d,100+,1. Unmodified Baseline,100.0,100.0,100.0
+5705ea7975f01819005e775d,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570e5bf40dc6ce1900204f91,100+,1. Unmodified Baseline,100.0,100.0,100.0
+570e5bf40dc6ce1900204f91,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57283f66ff5b5019007d9ff4,100+,1. Unmodified Baseline,100.0,0.0,80.0
+57283f66ff5b5019007d9ff4,100+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+56fb9055b28b3419009f1e2b,100+,1. Unmodified Baseline,100.0,100.0,100.0
+56fb9055b28b3419009f1e2b,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cd97f862d2951400fa676a,100+,1. Unmodified Baseline,0.0,0.0,0.0
+56cd97f862d2951400fa676a,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572ead7cc246551400ce44d9,100+,1. Unmodified Baseline,0.0,0.0,0.0
+572ead7cc246551400ce44d9,100+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57266b20dd62a815002e8446,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57266b20dd62a815002e8446,100+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57302525a23a5019007fce5b,100+,1. Unmodified Baseline,100.0,100.0,100.0
+57302525a23a5019007fce5b,100+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57333dc4d058e614000b57af,200+,1. Unmodified Baseline,100.0,0.0,75.67567567567568
+57333dc4d058e614000b57af,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,75.67567567567568
+57264f965951b619008f6f89,200+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57264f965951b619008f6f89,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+570bdcc9ec8fbc190045bb95,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570bdcc9ec8fbc190045bb95,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e10feecd28a01900c67515,200+,1. Unmodified Baseline,100.0,0.0,80.0
+56e10feecd28a01900c67515,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5733f0774776f4190066156e,200+,1. Unmodified Baseline,0.0,0.0,0.0
+5733f0774776f4190066156e,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57283f892ca10214002da183,200+,1. Unmodified Baseline,100.0,0.0,50.0
+57283f892ca10214002da183,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+56ddf70a4396321400ee251b,200+,1. Unmodified Baseline,0.0,100.0,100.0
+56ddf70a4396321400ee251b,200+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57302c1e04bcaa1900d772cf,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57302c1e04bcaa1900d772cf,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d3711659d6e414001463d0,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56d3711659d6e414001463d0,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731f9fa0fdd8d15006c66a8,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5731f9fa0fdd8d15006c66a8,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57306625396df919000960e6,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57306625396df919000960e6,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ff318a23a5019007fcb97,200+,1. Unmodified Baseline,0.0,0.0,0.0
+572ff318a23a5019007fcb97,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57305bf72461fd1900a9cdd2,200+,1. Unmodified Baseline,0.0,0.0,16.666666666666664
+57305bf72461fd1900a9cdd2,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,15.384615384615383
+572fd9b4a23a5019007fca8c,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572fd9b4a23a5019007fca8c,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570bd80cec8fbc190045bb60,200+,1. Unmodified Baseline,100.0,0.0,50.0
+570bd80cec8fbc190045bb60,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5726524fdd62a815002e8181,200+,1. Unmodified Baseline,0.0,0.0,0.0
+5726524fdd62a815002e8181,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+570aa92c4103511400d598d7,200+,1. Unmodified Baseline,100.0,0.0,0.0
+570aa92c4103511400d598d7,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570c9048b3d812140066d227,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570c9048b3d812140066d227,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727fc3cff5b5019007d9a24,200+,1. Unmodified Baseline,100.0,0.0,28.57142857142857
+5727fc3cff5b5019007d9a24,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,28.57142857142857
+56cf8915234ae51400d9be15,200+,1. Unmodified Baseline,100.0,0.0,0.0
+56cf8915234ae51400d9be15,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5727cfc5ff5b5019007d95ba,200+,1. Unmodified Baseline,0.0,0.0,0.0
+5727cfc5ff5b5019007d95ba,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56cf5376aab44d1400b88fdb,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56cf5376aab44d1400b88fdb,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57264cde708984140094c1be,200+,1. Unmodified Baseline,0.0,0.0,0.0
+57264cde708984140094c1be,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572751d2dd62a815002e9afc,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572751d2dd62a815002e9afc,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572812d44b864d19001643ca,200+,1. Unmodified Baseline,100.0,0.0,62.5
+572812d44b864d19001643ca,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,62.5
+572f709d947a6a140053c968,200+,1. Unmodified Baseline,0.0,0.0,0.0
+572f709d947a6a140053c968,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572676e75951b619008f7377,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572676e75951b619008f7377,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570abdb26d058f19001830c0,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570abdb26d058f19001830c0,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5734606cacc1501500babe4b,200+,1. Unmodified Baseline,0.0,0.0,0.0
+5734606cacc1501500babe4b,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572a0e4b6aef051400155214,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572a0e4b6aef051400155214,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57319f2f0fdd8d15006c63fb,200+,1. Unmodified Baseline,100.0,0.0,74.99999999999999
+57319f2f0fdd8d15006c63fb,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,74.99999999999999
+572ac68dbe1ee31400cb8228,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572ac68dbe1ee31400cb8228,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ed29703f9891900756a54,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572ed29703f9891900756a54,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57319240a5e9cc1400cdc0d6,200+,1. Unmodified Baseline,0.0,0.0,0.0
+57319240a5e9cc1400cdc0d6,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57281249ff5b5019007d9c6d,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57281249ff5b5019007d9c6d,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573018c0b2c2fd140056885b,200+,1. Unmodified Baseline,0.0,0.0,0.0
+573018c0b2c2fd140056885b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572aca7d111d821400f38d78,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572aca7d111d821400f38d78,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57271342f1498d1400e8f33b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57271342f1498d1400e8f33b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727fe954b864d19001641ae,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5727fe954b864d19001641ae,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572aa3cfbe1ee31400cb80f4,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572aa3cfbe1ee31400cb80f4,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a8e0834ae481900deab81,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572a8e0834ae481900deab81,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5730b4282461fd1900a9cfc7,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5730b4282461fd1900a9cfc7,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57309446396df919000961ba,200+,1. Unmodified Baseline,100.0,0.0,50.0
+57309446396df919000961ba,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5727c9d22ca10214002d963b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5727c9d22ca10214002d963b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5729690daf94a219006aa3b8,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5729690daf94a219006aa3b8,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e833ff00c9c71400d77623,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56e833ff00c9c71400d77623,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5706ce092eaba6190074ad0c,200+,1. Unmodified Baseline,100.0,0.0,0.0
+5706ce092eaba6190074ad0c,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570d4faffed7b91900d45e62,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570d4faffed7b91900d45e62,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d3686b59d6e41400146308,200+,1. Unmodified Baseline,100.0,0.0,40.0
+56d3686b59d6e41400146308,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+56f9f994f34c681400b0bf21,200+,1. Unmodified Baseline,100.0,0.0,0.0
+56f9f994f34c681400b0bf21,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570b4c3c6b8089140040f862,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570b4c3c6b8089140040f862,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570d29c2b3d812140066d4c0,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570d29c2b3d812140066d4c0,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572fd47fa23a5019007fca57,200+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+572fd47fa23a5019007fca57,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56e131aecd28a01900c67690,200+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56e131aecd28a01900c67690,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+570a8ca86d058f1900182f89,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570a8ca86d058f1900182f89,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e7989c37bdd419002c41d6,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56e7989c37bdd419002c41d6,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57294dda1d0469140077926d,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57294dda1d0469140077926d,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725b701ec44d21400f3d439,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5725b701ec44d21400f3d439,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f7ac2b2c2fd140056816b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572f7ac2b2c2fd140056816b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570c561eb3d812140066d143,200+,1. Unmodified Baseline,0.0,0.0,0.0
+570c561eb3d812140066d143,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572f516fb2c2fd1400568017,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572f516fb2c2fd1400568017,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5707294790286e26004fc96b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5707294790286e26004fc96b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731752de6313a140071cf59,200+,1. Unmodified Baseline,100.0,0.0,90.9090909090909
+5731752de6313a140071cf59,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,90.9090909090909
+570aa0106d058f1900183014,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570aa0106d058f1900183014,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f9d1db2c2fd140056825f,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572f9d1db2c2fd140056825f,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a8448be1ee31400cb8068,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572a8448be1ee31400cb8068,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e02a437aa994140058e2df,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56e02a437aa994140058e2df,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56ddbb4b66d3e219004dacba,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56ddbb4b66d3e219004dacba,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57097c1c200fba1400368062,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57097c1c200fba1400368062,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572abfa0be1ee31400cb8211,200+,1. Unmodified Baseline,100.0,100.0,100.0
+572abfa0be1ee31400cb8211,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5733e19dd058e614000b64aa,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5733e19dd058e614000b64aa,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727b47d2ca10214002d945b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5727b47d2ca10214002d945b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731434205b4da19006bcf88,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5731434205b4da19006bcf88,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f840dea6d7ea1400e1750f,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56f840dea6d7ea1400e1750f,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570fce815ab6b8190039102e,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570fce815ab6b8190039102e,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570a38604103511400d595d1,200+,1. Unmodified Baseline,100.0,100.0,100.0
+570a38604103511400d595d1,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725f1a489a1e219009ac0d7,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5725f1a489a1e219009ac0d7,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56db40d4e7c41114004b4fc0,200+,1. Unmodified Baseline,100.0,0.0,0.0
+56db40d4e7c41114004b4fc0,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5733496fd058e614000b582f,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5733496fd058e614000b582f,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5735c92f012e2f140011a045,200+,1. Unmodified Baseline,100.0,0.0,40.0
+5735c92f012e2f140011a045,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+570cfa75fed7b91900d45b90,200+,1. Unmodified Baseline,100.0,0.0,50.0
+570cfa75fed7b91900d45b90,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5726dc09dd62a815002e92fa,200+,1. Unmodified Baseline,0.0,0.0,0.0
+5726dc09dd62a815002e92fa,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56f8f77f9e9bad19000a078f,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56f8f77f9e9bad19000a078f,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57064d8c52bb8914006899d1,200+,1. Unmodified Baseline,0.0,0.0,0.0
+57064d8c52bb8914006899d1,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5727c1aeff5b5019007d9481,200+,1. Unmodified Baseline,100.0,0.0,87.50000000000001
+5727c1aeff5b5019007d9481,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,87.50000000000001
+56f83483aef2371900625f0e,200+,1. Unmodified Baseline,0.0,0.0,0.0
+56f83483aef2371900625f0e,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57278768708984140094e00a,200+,1. Unmodified Baseline,100.0,100.0,100.0
+57278768708984140094e00a,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a8196be1ee31400cb8057,200+,1. Unmodified Baseline,100.0,0.0,0.0
+572a8196be1ee31400cb8057,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572abae4be1ee31400cb81dd,200+,1. Unmodified Baseline,100.0,0.0,0.0
+572abae4be1ee31400cb81dd,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57278d8e5951b619008f8d53,200+,1. Unmodified Baseline,0.0,0.0,0.0
+57278d8e5951b619008f8d53,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57327238e99e3014001e67b9,200+,1. Unmodified Baseline,0.0,0.0,0.0
+57327238e99e3014001e67b9,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570d79d0fed7b91900d46198,200+,1. Unmodified Baseline,0.0,0.0,0.0
+570d79d0fed7b91900d46198,200+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5728cdc64b864d1900164e73,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5728cdc64b864d1900164e73,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572edaa1dfa6aa1500f8d463,200+,1. Unmodified Baseline,100.0,0.0,0.0
+572edaa1dfa6aa1500f8d463,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,6.451612903225806
+56d4f63e2ccc5a1400d8338d,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56d4f63e2ccc5a1400d8338d,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cf5b40aab44d1400b89101,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56cf5b40aab44d1400b89101,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570fcd6d5ab6b8190039101d,200+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+570fcd6d5ab6b8190039101d,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5727e04eff5b5019007d974b,200+,1. Unmodified Baseline,100.0,100.0,100.0
+5727e04eff5b5019007d974b,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d128ed17492d1400aabada,200+,1. Unmodified Baseline,100.0,0.0,80.0
+56d128ed17492d1400aabada,200+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+56d127f317492d1400aabab7,200+,1. Unmodified Baseline,100.0,100.0,100.0
+56d127f317492d1400aabab7,200+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56e767c200c9c71400d770c1,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56e767c200c9c71400d770c1,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57276c675951b619008f89b3,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57276c675951b619008f89b3,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573027b6947a6a140053d1b9,300+,1. Unmodified Baseline,100.0,0.0,20.0
+573027b6947a6a140053d1b9,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,20.0
+56d106be17492d1400aab774,300+,1. Unmodified Baseline,0.0,0.0,0.0
+56d106be17492d1400aab774,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57280b532ca10214002d9c7b,300+,1. Unmodified Baseline,100.0,0.0,35.294117647058826
+57280b532ca10214002d9c7b,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,35.294117647058826
+57096ee9ed30961900e8410d,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57096ee9ed30961900e8410d,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572931113f37b319004780ca,300+,1. Unmodified Baseline,100.0,0.0,0.0
+572931113f37b319004780ca,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57280e7d2ca10214002d9cc7,300+,1. Unmodified Baseline,0.0,0.0,0.0
+57280e7d2ca10214002d9cc7,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57296b6f1d046914007793fb,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57296b6f1d046914007793fb,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,54.54545454545454
+572e8700cb0c0d14000f1254,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572e8700cb0c0d14000f1254,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ecbdddfa6aa1500f8d3ce,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+572ecbdddfa6aa1500f8d3ce,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5731bc330fdd8d15006c64be,300+,1. Unmodified Baseline,100.0,0.0,0.0
+5731bc330fdd8d15006c64be,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5730a225069b5314008321d9,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5730a225069b5314008321d9,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570ab5396d058f19001830a5,300+,1. Unmodified Baseline,100.0,100.0,100.0
+570ab5396d058f19001830a5,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573256660fdd8d15006c69e3,300+,1. Unmodified Baseline,0.0,100.0,100.0
+573256660fdd8d15006c69e3,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727c3b02ca10214002d95bb,300+,1. Unmodified Baseline,100.0,0.0,80.0
+5727c3b02ca10214002d95bb,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+572810ec2ca10214002d9d08,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572810ec2ca10214002d9d08,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572886d43acd2414000dfaa3,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572886d43acd2414000dfaa3,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572e9c8cc246551400ce43e8,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572e9c8cc246551400ce43e8,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57340645d058e614000b67f8,300+,1. Unmodified Baseline,100.0,0.0,40.00000000000001
+57340645d058e614000b67f8,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.00000000000001
+56db78b8e7c41114004b5173,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56db78b8e7c41114004b5173,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57267420dd62a815002e8574,300+,1. Unmodified Baseline,0.0,0.0,0.0
+57267420dd62a815002e8574,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726bbb8dd62a815002e8ea0,300+,1. Unmodified Baseline,0.0,0.0,0.0
+5726bbb8dd62a815002e8ea0,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572f7588947a6a140053c984,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572f7588947a6a140053c984,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570aae5d4103511400d59921,300+,1. Unmodified Baseline,100.0,0.0,46.15384615384615
+570aae5d4103511400d59921,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,46.15384615384615
+57342171d058e614000b69a4,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57342171d058e614000b69a4,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572aac81f75d5e190021fc22,300+,1. Unmodified Baseline,0.0,0.0,25.0
+572aac81f75d5e190021fc22,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,25.0
+57303e0704bcaa1900d773fb,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57303e0704bcaa1900d773fb,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5730368a04bcaa1900d7737f,300+,1. Unmodified Baseline,0.0,0.0,0.0
+5730368a04bcaa1900d7737f,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57326bf10fdd8d15006c6ab7,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57326bf10fdd8d15006c6ab7,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728cbb5ff5b5019007da6c9,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5728cbb5ff5b5019007da6c9,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731dedd0fdd8d15006c65cd,300+,1. Unmodified Baseline,100.0,0.0,0.0
+5731dedd0fdd8d15006c65cd,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570d1780b3d812140066d407,300+,1. Unmodified Baseline,100.0,0.0,80.0
+570d1780b3d812140066d407,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5731cc95e99e3014001e62ac,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5731cc95e99e3014001e62ac,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5725e86d89a1e219009ac07e,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5725e86d89a1e219009ac07e,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56e8f74999e8941900975f41,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56e8f74999e8941900975f41,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+573366074776f419006609e7,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+573366074776f419006609e7,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5726134f89a1e219009ac1fc,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5726134f89a1e219009ac1fc,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570c98ccfed7b91900d45a0f,300+,1. Unmodified Baseline,100.0,100.0,100.0
+570c98ccfed7b91900d45a0f,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572cba08750c471900ed4cfd,300+,1. Unmodified Baseline,100.0,0.0,23.076923076923077
+572cba08750c471900ed4cfd,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,23.076923076923077
+56f95c439b226e1400dd13ac,300+,1. Unmodified Baseline,100.0,0.0,50.0
+56f95c439b226e1400dd13ac,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5730ff8ba5e9cc1400cdbb81,300+,1. Unmodified Baseline,0.0,0.0,40.0
+5730ff8ba5e9cc1400cdbb81,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727bdd3ff5b5019007d93ee,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5727bdd3ff5b5019007d93ee,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5705fb9e52bb89140068975c,300+,1. Unmodified Baseline,0.0,0.0,50.0
+5705fb9e52bb89140068975c,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,50.0
+56e0fca4231d4119001ac542,300+,1. Unmodified Baseline,100.0,0.0,0.0
+56e0fca4231d4119001ac542,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56f8e01d9b226e1400dd1165,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56f8e01d9b226e1400dd1165,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+573409cd4776f41900661776,300+,1. Unmodified Baseline,100.0,100.0,100.0
+573409cd4776f41900661776,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725c6a489a1e219009abe7a,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5725c6a489a1e219009abe7a,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572785c5f1498d1400e8fab5,300+,1. Unmodified Baseline,100.0,0.0,0.0
+572785c5f1498d1400e8fab5,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5728b6a6ff5b5019007da538,300+,1. Unmodified Baseline,100.0,0.0,0.0
+5728b6a6ff5b5019007da538,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+573189d6e6313a140071d063,300+,1. Unmodified Baseline,100.0,100.0,100.0
+573189d6e6313a140071d063,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573011ac947a6a140053d037,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+573011ac947a6a140053d037,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57315939a5e9cc1400cdbed4,300+,1. Unmodified Baseline,0.0,0.0,0.0
+57315939a5e9cc1400cdbed4,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+570daddb16d0071400510cb5,300+,1. Unmodified Baseline,100.0,100.0,100.0
+570daddb16d0071400510cb5,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d62acb1c85041400946f54,300+,1. Unmodified Baseline,0.0,0.0,0.0
+56d62acb1c85041400946f54,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5727657f708984140094dcf8,300+,1. Unmodified Baseline,100.0,0.0,50.0
+5727657f708984140094dcf8,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5733fa9a4776f41900661628,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5733fa9a4776f41900661628,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f89de79e9bad19000a01d3,300+,1. Unmodified Baseline,100.0,0.0,0.0
+56f89de79e9bad19000a01d3,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570d2b46b3d812140066d4dc,300+,1. Unmodified Baseline,100.0,0.0,0.0
+570d2b46b3d812140066d4dc,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+571ab39a10f8ca14003052f6,300+,1. Unmodified Baseline,100.0,100.0,100.0
+571ab39a10f8ca14003052f6,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56ce2b2daab44d1400b884f3,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56ce2b2daab44d1400b884f3,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57280e1aff5b5019007d9bef,300+,1. Unmodified Baseline,0.0,0.0,0.0
+57280e1aff5b5019007d9bef,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+570a03776d058f1900182c6b,300+,1. Unmodified Baseline,100.0,100.0,100.0
+570a03776d058f1900182c6b,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ecbdddfa6aa1500f8d3cc,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+572ecbdddfa6aa1500f8d3cc,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5728c5532ca10214002da763,300+,1. Unmodified Baseline,100.0,0.0,20.0
+5728c5532ca10214002da763,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,20.0
+56de498bcffd8e1900b4b7a2,300+,1. Unmodified Baseline,0.0,0.0,66.66666666666666
+56de498bcffd8e1900b4b7a2,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,66.66666666666666
+56fb81078ddada1400cd64ab,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56fb81078ddada1400cd64ab,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570f4d1080d9841400ab357b,300+,1. Unmodified Baseline,100.0,0.0,80.0
+570f4d1080d9841400ab357b,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+570cdc1afed7b91900d45a35,300+,1. Unmodified Baseline,0.0,0.0,0.0
+570cdc1afed7b91900d45a35,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56db1e20e7c41114004b4d8b,300+,1. Unmodified Baseline,100.0,0.0,0.0
+56db1e20e7c41114004b4d8b,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57100918b654c5140001f77e,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57100918b654c5140001f77e,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57268380dd62a815002e87dc,300+,1. Unmodified Baseline,0.0,0.0,66.66666666666666
+57268380dd62a815002e87dc,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572784e7f1498d1400e8faa3,300+,1. Unmodified Baseline,100.0,0.0,15.384615384615385
+572784e7f1498d1400e8faa3,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,15.384615384615385
+570cd23eb3d812140066d28c,300+,1. Unmodified Baseline,100.0,0.0,0.0
+570cd23eb3d812140066d28c,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57265794708984140094c30c,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57265794708984140094c30c,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56f896ab9e9bad19000a0196,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56f896ab9e9bad19000a0196,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572952116aef051400154cd7,300+,1. Unmodified Baseline,100.0,0.0,80.0
+572952116aef051400154cd7,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5725ee8a38643c19005acebd,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5725ee8a38643c19005acebd,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56d96a31dc89441400fdb423,300+,1. Unmodified Baseline,0.0,0.0,50.0
+56d96a31dc89441400fdb423,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726516a708984140094c225,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5726516a708984140094c225,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dfb5977aa994140058e02d,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfb5977aa994140058e02d,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570feb9480d9841400ab3731,300+,1. Unmodified Baseline,100.0,100.0,100.0
+570feb9480d9841400ab3731,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5730e504f6cb411900e24521,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5730e504f6cb411900e24521,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5730299db2c2fd14005689a7,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5730299db2c2fd14005689a7,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572648e8dd62a815002e8078,300+,1. Unmodified Baseline,100.0,100.0,100.0
+572648e8dd62a815002e8078,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a130d6aef05140015523e,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+572a130d6aef05140015523e,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56cf2fb5aab44d1400b88de0,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56cf2fb5aab44d1400b88de0,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572edff503f9891900756aad,300+,1. Unmodified Baseline,0.0,0.0,15.384615384615383
+572edff503f9891900756aad,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5725f69138643c19005acf13,300+,1. Unmodified Baseline,0.0,0.0,83.33333333333334
+5725f69138643c19005acf13,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,83.33333333333334
+5730b1488ab72b1400f9c6a5,300+,1. Unmodified Baseline,100.0,100.0,100.0
+5730b1488ab72b1400f9c6a5,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57340865d058e614000b6824,300+,1. Unmodified Baseline,100.0,0.0,0.0
+57340865d058e614000b6824,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57309c8e2461fd1900a9cf0b,300+,1. Unmodified Baseline,100.0,0.0,0.0
+57309c8e2461fd1900a9cf0b,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572878323acd2414000dfa36,300+,1. Unmodified Baseline,100.0,0.0,40.0
+572878323acd2414000dfa36,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+5728d9e23acd2414000e0033,300+,1. Unmodified Baseline,100.0,0.0,50.0
+5728d9e23acd2414000e0033,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5733f9bcd058e614000b66e3,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5733f9bcd058e614000b66e3,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57328f64b9988014000c7684,300+,1. Unmodified Baseline,0.0,0.0,0.0
+57328f64b9988014000c7684,300+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56cecff4aab44d1400b88abf,300+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56cecff4aab44d1400b88abf,300+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56f992a89b226e1400dd15c4,300+,1. Unmodified Baseline,100.0,100.0,100.0
+56f992a89b226e1400dd15c4,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57302525a23a5019007fce5e,300+,1. Unmodified Baseline,100.0,100.0,100.0
+57302525a23a5019007fce5e,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573181fd05b4da19006bd1fd,300+,1. Unmodified Baseline,100.0,100.0,100.0
+573181fd05b4da19006bd1fd,300+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725bb4038643c19005acc05,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5725bb4038643c19005acc05,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57284618ff5b5019007da0ac,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57284618ff5b5019007da0ac,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570e66100dc6ce1900205010,400+,1. Unmodified Baseline,0.0,0.0,0.0
+570e66100dc6ce1900205010,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56d504539d1b871400ae05ed,400+,1. Unmodified Baseline,0.0,0.0,0.0
+56d504539d1b871400ae05ed,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5730c426aca1c71400fe5a95,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5730c426aca1c71400fe5a95,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57332a734776f4190066072a,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57332a734776f4190066072a,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726be28f1498d1400e8e9df,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5726be28f1498d1400e8e9df,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572973f76aef051400154f0d,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572973f76aef051400154f0d,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726bf80f1498d1400e8ea1c,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5726bf80f1498d1400e8ea1c,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f65e9b2c2fd14005680ce,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572f65e9b2c2fd14005680ce,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f74dc0a6d7ea1400e1717e,400+,1. Unmodified Baseline,100.0,0.0,40.0
+56f74dc0a6d7ea1400e1717e,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+57311e4ca5e9cc1400cdbc43,400+,1. Unmodified Baseline,100.0,0.0,36.36363636363636
+57311e4ca5e9cc1400cdbc43,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,36.36363636363636
+57265a58dd62a815002e8273,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57265a58dd62a815002e8273,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726d16c708984140094d228,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5726d16c708984140094d228,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d54a582593cc1400307b26,400+,1. Unmodified Baseline,0.0,0.0,0.0
+56d54a582593cc1400307b26,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56de45f5cffd8e1900b4b767,400+,1. Unmodified Baseline,100.0,100.0,100.0
+56de45f5cffd8e1900b4b767,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5729cdaa3f37b31900478574,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5729cdaa3f37b31900478574,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5710e8c8a58dae1900cd6b28,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5710e8c8a58dae1900cd6b28,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57344a29879d6814001ca4a4,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57344a29879d6814001ca4a4,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570b5c156b8089140040f8c5,400+,1. Unmodified Baseline,0.0,0.0,50.0
+570b5c156b8089140040f8c5,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,50.0
+57267fa95951b619008f74c9,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57267fa95951b619008f74c9,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571a1ecc10f8ca1400304efe,400+,1. Unmodified Baseline,100.0,100.0,100.0
+571a1ecc10f8ca1400304efe,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726db92708984140094d3d1,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5726db92708984140094d3d1,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56f6fb773d8e2e1400e3730b,400+,1. Unmodified Baseline,100.0,100.0,100.0
+56f6fb773d8e2e1400e3730b,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572aabc4111d821400f38c99,400+,1. Unmodified Baseline,0.0,0.0,0.0
+572aabc4111d821400f38c99,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5728fdf9af94a219006a9ee7,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5728fdf9af94a219006a9ee7,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572bfa0f750c471900ed4c58,400+,1. Unmodified Baseline,100.0,0.0,0.0
+572bfa0f750c471900ed4c58,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56d3686b59d6e41400146305,400+,1. Unmodified Baseline,0.0,100.0,100.0
+56d3686b59d6e41400146305,400+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57319e32e99e3014001e6189,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57319e32e99e3014001e6189,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726e667f1498d1400e8ef58,400+,1. Unmodified Baseline,100.0,0.0,0.0
+5726e667f1498d1400e8ef58,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57296e256aef051400154e73,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57296e256aef051400154e73,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57290c2f3f37b31900477fd0,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57290c2f3f37b31900477fd0,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+570c33506b8089140040fc1c,400+,1. Unmodified Baseline,100.0,100.0,100.0
+570c33506b8089140040fc1c,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ec73bdfa6aa1500f8d398,400+,1. Unmodified Baseline,0.0,0.0,0.0
+572ec73bdfa6aa1500f8d398,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5726cfd8f1498d1400e8ebfa,400+,1. Unmodified Baseline,0.0,100.0,100.0
+5726cfd8f1498d1400e8ebfa,400+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57267d66f1498d1400e8e184,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57267d66f1498d1400e8e184,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5728d6963acd2414000dfff1,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5728d6963acd2414000dfff1,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d0c933234ae51400d9c43e,400+,1. Unmodified Baseline,100.0,0.0,72.72727272727272
+56d0c933234ae51400d9c43e,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,72.72727272727272
+57267878dd62a815002e862e,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57267878dd62a815002e862e,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726ed6cf1498d1400e8f00d,400+,1. Unmodified Baseline,100.0,0.0,9.523809523809524
+5726ed6cf1498d1400e8f00d,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,9.523809523809524
+5726b0ca708984140094cdf7,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5726b0ca708984140094cdf7,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5730af4a069b53140083224e,400+,1. Unmodified Baseline,100.0,0.0,11.11111111111111
+5730af4a069b53140083224e,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,11.11111111111111
+5709cc734103511400d5944a,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5709cc734103511400d5944a,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727eae03acd2414000defdc,400+,1. Unmodified Baseline,100.0,0.0,50.0
+5727eae03acd2414000defdc,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+572a94c7111d821400f38c0f,400+,1. Unmodified Baseline,100.0,0.0,28.571428571428577
+572a94c7111d821400f38c0f,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,28.571428571428577
+5728b6383acd2414000dfd33,400+,1. Unmodified Baseline,100.0,0.0,0.0
+5728b6383acd2414000dfd33,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572abb31111d821400f38d0e,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572abb31111d821400f38d0e,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57277ee9f1498d1400e8f9d0,400+,1. Unmodified Baseline,100.0,0.0,0.0
+57277ee9f1498d1400e8f9d0,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+570c02e4ec8fbc190045bc18,400+,1. Unmodified Baseline,100.0,0.0,47.99999999999999
+570c02e4ec8fbc190045bc18,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,47.99999999999999
+572618d0ec44d21400f3d8c4,400+,1. Unmodified Baseline,100.0,0.0,0.0
+572618d0ec44d21400f3d8c4,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57303380a23a5019007fcf6a,400+,1. Unmodified Baseline,100.0,0.0,0.0
+57303380a23a5019007fcf6a,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56f71cd0711bf01900a44987,400+,1. Unmodified Baseline,100.0,100.0,100.0
+56f71cd0711bf01900a44987,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572fabd004bcaa1900d76bac,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572fabd004bcaa1900d76bac,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57106d2fb654c5140001f8f2,400+,1. Unmodified Baseline,0.0,0.0,66.66666666666666
+57106d2fb654c5140001f8f2,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,66.66666666666666
+5727fd58ff5b5019007d9a48,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5727fd58ff5b5019007d9a48,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725c61489a1e219009abe74,400+,1. Unmodified Baseline,100.0,0.0,57.14285714285715
+5725c61489a1e219009abe74,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,57.14285714285715
+5728a9702ca10214002da559,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5728a9702ca10214002da559,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573432b34776f41900661a5c,400+,1. Unmodified Baseline,100.0,100.0,100.0
+573432b34776f41900661a5c,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573449b1acc1501500babd9c,400+,1. Unmodified Baseline,100.0,0.0,57.14285714285715
+573449b1acc1501500babd9c,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,57.14285714285715
+572f661fa23a5019007fc5d1,400+,1. Unmodified Baseline,0.0,0.0,0.0
+572f661fa23a5019007fc5d1,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56df7d005ca0a614008f9b1e,400+,1. Unmodified Baseline,100.0,100.0,100.0
+56df7d005ca0a614008f9b1e,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56f9525a9b226e1400dd130c,400+,1. Unmodified Baseline,100.0,100.0,100.0
+56f9525a9b226e1400dd130c,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570fe7a580d9841400ab370f,400+,1. Unmodified Baseline,100.0,100.0,100.0
+570fe7a580d9841400ab370f,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726a158708984140094cc5d,400+,1. Unmodified Baseline,100.0,0.0,0.0
+5726a158708984140094cc5d,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5735d0f46c16ec1900b92826,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5735d0f46c16ec1900b92826,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727e58aff5b5019007d97d3,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5727e58aff5b5019007d97d3,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5729458baf94a219006aa230,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5729458baf94a219006aa230,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5722c9db0dadf01500fa1eed,400+,1. Unmodified Baseline,100.0,0.0,50.0
+5722c9db0dadf01500fa1eed,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+570c35b9ec8fbc190045bdc1,400+,1. Unmodified Baseline,100.0,100.0,100.0
+570c35b9ec8fbc190045bdc1,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572e97d1c246551400ce43ad,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572e97d1c246551400ce43ad,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57333f25d058e614000b57c1,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57333f25d058e614000b57c1,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57262e99271a42140099d710,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57262e99271a42140099d710,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+57096955ed30961900e840c6,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57096955ed30961900e840c6,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57115ac550c2381900b54a79,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57115ac550c2381900b54a79,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57293c473f37b31900478155,400+,1. Unmodified Baseline,0.0,100.0,100.0
+57293c473f37b31900478155,400+,2. Paired Reversed MaxP (Yours),0.0,100.0,100.0
+57316f8d05b4da19006bd166,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57316f8d05b4da19006bd166,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572eeb54c246551400ce47a9,400+,1. Unmodified Baseline,100.0,0.0,8.0
+572eeb54c246551400ce47a9,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,8.0
+5706ee379e06ca38007e921f,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5706ee379e06ca38007e921f,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57277fec5951b619008f8b72,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57277fec5951b619008f8b72,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57264a0ef1498d1400e8db43,400+,1. Unmodified Baseline,100.0,0.0,40.0
+57264a0ef1498d1400e8db43,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+5726af505951b619008f7a4b,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5726af505951b619008f7a4b,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57268e59708984140094c9f9,400+,1. Unmodified Baseline,0.0,0.0,0.0
+57268e59708984140094c9f9,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+56dd36749a695914005b956a,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+56dd36749a695914005b956a,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+572a4f691d046914007798f4,400+,1. Unmodified Baseline,0.0,0.0,0.0
+572a4f691d046914007798f4,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5709867ced30961900e8427f,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5709867ced30961900e8427f,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573424434776f41900661943,400+,1. Unmodified Baseline,100.0,0.0,0.0
+573424434776f41900661943,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5709a509200fba1400368212,400+,1. Unmodified Baseline,0.0,0.0,0.0
+5709a509200fba1400368212,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57268900f1498d1400e8e322,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57268900f1498d1400e8e322,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572823673acd2414000df574,400+,1. Unmodified Baseline,100.0,0.0,80.0
+572823673acd2414000df574,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5725ce3c89a1e219009abf05,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5725ce3c89a1e219009abf05,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572ffbaa947a6a140053cee9,400+,1. Unmodified Baseline,0.0,0.0,0.0
+572ffbaa947a6a140053cee9,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572ec86dc246551400ce466e,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572ec86dc246551400ce466e,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725600a69ff041400e58c4b,400+,1. Unmodified Baseline,100.0,100.0,100.0
+5725600a69ff041400e58c4b,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57285ebc3acd2414000df968,400+,1. Unmodified Baseline,100.0,100.0,100.0
+57285ebc3acd2414000df968,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571aa02b10f8ca14003051dd,400+,1. Unmodified Baseline,100.0,100.0,100.0
+571aa02b10f8ca14003051dd,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57281ecd2ca10214002d9e44,400+,1. Unmodified Baseline,0.0,0.0,0.0
+57281ecd2ca10214002d9e44,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5725e5ce38643c19005ace53,400+,1. Unmodified Baseline,100.0,0.0,74.99999999999999
+5725e5ce38643c19005ace53,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,57.14285714285715
+571a616610f8ca140030500c,400+,1. Unmodified Baseline,0.0,0.0,0.0
+571a616610f8ca140030500c,400+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5728fb086aef051400154937,400+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5728fb086aef051400154937,400+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+572a15ffaf94a219006aa7d3,400+,1. Unmodified Baseline,100.0,100.0,100.0
+572a15ffaf94a219006aa7d3,400+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56ce78c5aab44d1400b887d3,500+,1. Unmodified Baseline,100.0,0.0,0.0
+56ce78c5aab44d1400b887d3,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5733ed1fd058e614000b65fc,500+,1. Unmodified Baseline,100.0,0.0,33.333333333333336
+5733ed1fd058e614000b65fc,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,33.333333333333336
+56be8fdf3aeaaa14008c90de,500+,1. Unmodified Baseline,0.0,0.0,0.0
+56be8fdf3aeaaa14008c90de,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572fa631b2c2fd14005682a5,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572fa631b2c2fd14005682a5,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570d6ae3b3d812140066d8b1,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570d6ae3b3d812140066d8b1,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572f447f947a6a140053c845,500+,1. Unmodified Baseline,100.0,0.0,16.666666666666664
+572f447f947a6a140053c845,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,16.666666666666664
+5731c2fd0fdd8d15006c6516,500+,1. Unmodified Baseline,100.0,0.0,80.0
+5731c2fd0fdd8d15006c6516,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+56e78da500c9c71400d772a7,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56e78da500c9c71400d772a7,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5733b0fb4776f41900661045,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5733b0fb4776f41900661045,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57265415dd62a815002e81af,500+,1. Unmodified Baseline,100.0,0.0,50.0
+57265415dd62a815002e81af,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5731e292b9d445190005e624,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5731e292b9d445190005e624,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728ba8d4b864d1900164d04,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5728ba8d4b864d1900164d04,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570e47250dc6ce1900204f0d,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570e47250dc6ce1900204f0d,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570fcc155ab6b8190039100d,500+,1. Unmodified Baseline,0.0,0.0,0.0
+570fcc155ab6b8190039100d,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57266a1ef1498d1400e8df04,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57266a1ef1498d1400e8df04,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573260fde17f3d1400422919,500+,1. Unmodified Baseline,100.0,100.0,100.0
+573260fde17f3d1400422919,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5737a5931c456719005744ea,500+,1. Unmodified Baseline,100.0,0.0,80.0
+5737a5931c456719005744ea,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,40.0
+5726b08c5951b619008f7a8b,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5726b08c5951b619008f7a8b,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728aa0f2ca10214002da56d,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5728aa0f2ca10214002da56d,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56fb741bb28b3419009f1d58,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56fb741bb28b3419009f1d58,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571df6a455697319006390d5,500+,1. Unmodified Baseline,100.0,0.0,50.0
+571df6a455697319006390d5,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+5727756af1498d1400e8f8a5,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5727756af1498d1400e8f8a5,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572eb73cc246551400ce454f,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572eb73cc246551400ce454f,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d4eaca2ccc5a1400d83347,500+,1. Unmodified Baseline,0.0,0.0,0.0
+56d4eaca2ccc5a1400d83347,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56cf6b6f4df3c31400b0d76e,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56cf6b6f4df3c31400b0d76e,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727f4004b864d190016408b,500+,1. Unmodified Baseline,100.0,0.0,50.0
+5727f4004b864d190016408b,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56d4f63e2ccc5a1400d8338e,500+,1. Unmodified Baseline,0.0,100.0,100.0
+56d4f63e2ccc5a1400d8338e,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d4e5022ccc5a1400d832fc,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56d4e5022ccc5a1400d832fc,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728d9ff3acd2414000e003c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5728d9ff3acd2414000e003c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570c59bbfed7b91900d458f7,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570c59bbfed7b91900d458f7,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57265c63f1498d1400e8dd3f,500+,1. Unmodified Baseline,0.0,0.0,0.0
+57265c63f1498d1400e8dd3f,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572817492ca10214002d9da9,500+,1. Unmodified Baseline,0.0,0.0,0.0
+572817492ca10214002d9da9,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,28.571428571428577
+5733f7b3d058e614000b66a3,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5733f7b3d058e614000b66a3,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726a7b4dd62a815002e8c26,500+,1. Unmodified Baseline,100.0,0.0,42.857142857142854
+5726a7b4dd62a815002e8c26,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,42.857142857142854
+57270d33dd62a815002e985a,500+,1. Unmodified Baseline,100.0,0.0,80.0
+57270d33dd62a815002e985a,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+570de9870b85d914000d7bc5,500+,1. Unmodified Baseline,100.0,0.0,33.333333333333336
+570de9870b85d914000d7bc5,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,33.333333333333336
+56fb67c88ddada1400cd63d9,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56fb67c88ddada1400cd63d9,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57267430dd62a815002e857e,500+,1. Unmodified Baseline,100.0,0.0,50.0
+57267430dd62a815002e857e,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+56dee1f8c65bf219000b3dcb,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56dee1f8c65bf219000b3dcb,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728400b3acd2414000df7be,500+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5728400b3acd2414000df7be,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+5726c86bf1498d1400e8eb22,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5726c86bf1498d1400e8eb22,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725c28a271a42140099d150,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5725c28a271a42140099d150,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727b808ff5b5019007d9359,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5727b808ff5b5019007d9359,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57095dca200fba1400367ee5,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57095dca200fba1400367ee5,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+571078d1a58dae1900cd69c4,500+,1. Unmodified Baseline,100.0,0.0,50.0
+571078d1a58dae1900cd69c4,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+572a412f1d0469140077989c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572a412f1d0469140077989c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728284e3acd2414000df5ce,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5728284e3acd2414000df5ce,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a84c9be1ee31400cb8075,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572a84c9be1ee31400cb8075,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5728e029ff5b5019007da8ac,500+,1. Unmodified Baseline,100.0,0.0,50.0
+5728e029ff5b5019007da8ac,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+57276f4cdd62a815002e9cca,500+,1. Unmodified Baseline,100.0,0.0,80.0
+57276f4cdd62a815002e9cca,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+5731585ea5e9cc1400cdbecd,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5731585ea5e9cc1400cdbecd,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57340b224776f4190066179d,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57340b224776f4190066179d,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57286d4b4b864d19001649dd,500+,1. Unmodified Baseline,100.0,0.0,50.0
+57286d4b4b864d19001649dd,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+56db2b7fe7c41114004b4e90,500+,1. Unmodified Baseline,0.0,0.0,0.0
+56db2b7fe7c41114004b4e90,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572f827604bcaa1900d76a42,500+,1. Unmodified Baseline,100.0,0.0,0.0
+572f827604bcaa1900d76a42,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57280cc73acd2414000df31c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57280cc73acd2414000df31c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572a4d0f1d046914007798ea,500+,1. Unmodified Baseline,100.0,0.0,0.0
+572a4d0f1d046914007798ea,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,36.36363636363637
+5725df9238643c19005ace1d,500+,1. Unmodified Baseline,0.0,0.0,0.0
+5725df9238643c19005ace1d,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57344adb879d6814001ca4ba,500+,1. Unmodified Baseline,0.0,0.0,14.285714285714285
+57344adb879d6814001ca4ba,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5726afa0f1498d1400e8e74a,500+,1. Unmodified Baseline,0.0,0.0,11.764705882352942
+5726afa0f1498d1400e8e74a,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57070af49e06ca38007e92f8,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57070af49e06ca38007e92f8,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727c12a2ca10214002d956c,500+,1. Unmodified Baseline,0.0,0.0,0.0
+5727c12a2ca10214002d956c,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,33.333333333333336
+57095ba39928a81400471548,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57095ba39928a81400471548,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57313d3d05b4da19006bcf1a,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57313d3d05b4da19006bcf1a,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570b64986b8089140040f91e,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570b64986b8089140040f91e,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726016b89a1e219009ac14c,500+,1. Unmodified Baseline,100.0,0.0,0.0
+5726016b89a1e219009ac14c,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+57107932a58dae1900cd69cd,500+,1. Unmodified Baseline,0.0,0.0,20.0
+57107932a58dae1900cd69cd,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5726c713708984140094d142,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5726c713708984140094d142,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5731bbb5e99e3014001e6230,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5731bbb5e99e3014001e6230,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56d2779759d6e4140014601c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56d2779759d6e4140014601c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5727a7714b864d1900163991,500+,1. Unmodified Baseline,100.0,0.0,0.0
+5727a7714b864d1900163991,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+572ec0e903f98919007569f8,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572ec0e903f98919007569f8,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5710257ea58dae1900cd691d,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5710257ea58dae1900cd691d,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+573018d5947a6a140053d0e5,500+,1. Unmodified Baseline,100.0,100.0,100.0
+573018d5947a6a140053d0e5,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570c22336b8089140040fb3e,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570c22336b8089140040fb3e,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5733af354776f41900661020,500+,1. Unmodified Baseline,100.0,0.0,85.71428571428571
+5733af354776f41900661020,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,85.71428571428571
+5726701add62a815002e84cb,500+,1. Unmodified Baseline,100.0,0.0,0.0
+5726701add62a815002e84cb,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+5727a4444b864d190016391e,500+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5727a4444b864d190016391e,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+56d4d8702ccc5a1400d83296,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56d4d8702ccc5a1400d83296,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5725b54789a1e219009abd1c,500+,1. Unmodified Baseline,0.0,0.0,0.0
+5725b54789a1e219009abd1c,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+572862ab2ca10214002da2ce,500+,1. Unmodified Baseline,100.0,0.0,33.333333333333336
+572862ab2ca10214002da2ce,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,50.0
+573183df05b4da19006bd21e,500+,1. Unmodified Baseline,0.0,0.0,0.0
+573183df05b4da19006bd21e,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57320ae60fdd8d15006c6701,500+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+57320ae60fdd8d15006c6701,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+570a82334103511400d597b8,500+,1. Unmodified Baseline,100.0,100.0,100.0
+570a82334103511400d597b8,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572cad3cdfb02c14005c6bfb,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572cad3cdfb02c14005c6bfb,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+5726c05fdd62a815002e8f68,500+,1. Unmodified Baseline,100.0,0.0,66.66666666666666
+5726c05fdd62a815002e8f68,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,66.66666666666666
+572685275951b619008f7559,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572685275951b619008f7559,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57266881f1498d1400e8deb1,500+,1. Unmodified Baseline,0.0,0.0,0.0
+57266881f1498d1400e8deb1,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+57310bd705b4da19006bcd25,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57310bd705b4da19006bcd25,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57327d1a0fdd8d15006c6b14,500+,1. Unmodified Baseline,100.0,0.0,80.0
+57327d1a0fdd8d15006c6b14,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,80.0
+572fe51904bcaa1900d76e5f,500+,1. Unmodified Baseline,100.0,100.0,100.0
+572fe51904bcaa1900d76e5f,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572813372ca10214002d9d59,500+,1. Unmodified Baseline,0.0,0.0,0.0
+572813372ca10214002d9d59,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+570c2b766b8089140040fbbc,500+,1. Unmodified Baseline,0.0,0.0,0.0
+570c2b766b8089140040fbbc,500+,2. Paired Reversed MaxP (Yours),0.0,0.0,0.0
+5728d9a2ff5b5019007da818,500+,1. Unmodified Baseline,100.0,100.0,100.0
+5728d9a2ff5b5019007da818,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57317925497a881900248f4c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+57317925497a881900248f4c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+56dfba5f231d4119001abd2c,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56dfba5f231d4119001abd2c,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+57280ddb4b864d190016432c,500+,1. Unmodified Baseline,100.0,0.0,0.0
+57280ddb4b864d190016432c,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,0.0
+56cdd17262d2951400fa68ab,500+,1. Unmodified Baseline,100.0,100.0,100.0
+56cdd17262d2951400fa68ab,500+,2. Paired Reversed MaxP (Yours),100.0,100.0,100.0
+572c99202babe914003c299f,500+,1. Unmodified Baseline,100.0,0.0,100.0
+572c99202babe914003c299f,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,100.0
+572aba5a111d821400f38cfa,500+,1. Unmodified Baseline,100.0,0.0,93.33333333333333
+572aba5a111d821400f38cfa,500+,2. Paired Reversed MaxP (Yours),100.0,0.0,93.33333333333333

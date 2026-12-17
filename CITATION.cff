@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or experimental results, please cite it as below."
+title: "Paired Reversed Chunk MaxP: A Black-Box Indexing Method to Reduce End-of-Passage Position Bias in Dense Retrievers"
+type: software
+authors:
+  - family-names: "Bensirat"
+    given-names: "Mohamed El Yazid"
+    affiliation: "LISYS Lab, University of Mascara, Algeria"
+    email: "bensamine29@gmail.com"
+  - family-names: "Salem"
+    given-names: "Mohammed"
+    affiliation: "LISYS Lab, University of Mascara, Algeria"
+    orcid: "https://orcid.org/0000-0001-7052-5978"
+    email: "salem@univ-mascara.dz"
+year: 2026
+license: MIT
+repository-code: "https://github.com/Yazid-Bens/paired-reversed-maxp"
+keywords:
+  - dense retrieval
+  - position bias
+  - retrieval-augmented generation
+  - MaxP
+  - multi-view indexing

@@ -1,0 +1,6 @@
+Model,Method,Begin,Middle,End,HM,PSI,MRR@10,R@5,R@50,Index_MB
+gte-base-en-v1.5,1. Unmodified Baseline,86.23,78.64,69.98,77.71,0.188,75.17,84.1,93.53,28.1
+gte-base-en-v1.5,2. Paired Reversed MaxP (Yours),85.56,81.61,79.88,82.28,0.066,79.57,88.17,95.13,56.1
+gte-base-en-v1.5,3. 1-Vector Mean (ReverseEOL-style),84.19,80.75,77.64,80.77,0.078,77.89,86.77,94.9,28.1
+gte-base-en-v1.5,4. 2-Way Half-Split MaxP,86.69,83.63,78.04,82.63,0.1,80.08,88.37,95.67,56.1
+gte-base-en-v1.5,5. Segment Embed Avg (SEA),81.9,82.33,77.97,80.68,0.053,77.83,86.27,95.4,28.1
